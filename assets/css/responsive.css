@@ -1,0 +1,19 @@
+/* PC */
+@media (max-width: 1024px) {
+    
+}
+
+/* TABLET */
+@media (max-width: 1024px) and (max-width:740px) {
+    
+}
+/* MOBILE */
+@media (max-width: 739px) {
+    #nav >li {
+        display: block;
+    }
+
+    #header .search-btn {
+        display: none;
+    }
+}
